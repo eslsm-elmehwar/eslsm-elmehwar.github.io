@@ -58,6 +58,7 @@ ol.steps li::before{content:counter(s, arabic-indic);position:absolute;inset-inl
 .act{display:flex;align-items:center;justify-content:center;gap:6px;border-radius:12px;
   padding:10px 8px;font-weight:700;font-size:14px;border:1px solid var(--line);background:#fbf9f5}
 .act.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+.act.wide{grid-column:1 / -1}
 .links{display:grid;grid-template-columns:1fr 1fr;gap:9px}
 .links a{background:var(--card);border:1px solid var(--line);border-radius:12px;
   padding:11px 12px;font-weight:700;font-size:14px;display:flex;align-items:center;gap:7px}
